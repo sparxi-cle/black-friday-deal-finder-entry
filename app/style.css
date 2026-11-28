@@ -163,6 +163,10 @@ h1 { font-size: 30px; line-height: 1.2; margin: 6px 0 8px; letter-spacing: -0.5p
   .grid { grid-template-columns: 1fr; }
   h1 { font-size: 25px; }
   .brand { font-size: 26px; }
+  /* Keep the filter panel compact on a phone so the first deals appear without scrolling far. */
+  .filters { padding: 12px; gap: 8px; }
+  .search input, .sort select { padding: 8px 10px; }
+  .chip { font-size: 12px; padding: 5px 9px; }
   .facts { grid-template-columns: 1fr; gap: 0; }
   .facts dt { margin-top: 8px; }
   .now { font-size: 24px; }
